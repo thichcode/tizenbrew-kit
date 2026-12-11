@@ -10,9 +10,10 @@ export default async function handler(req, res) {
   }
 
   let backend = process.env.BACKEND_URL;
-  if (!backend || backend.includes('84.8.220.24') || backend.includes('shortvideo-resolver.fly.dev') || backend.includes('shortvideo-resolver.onrender.com') || backend.includes('find-football-tizenbrew.onrender.com') || backend.includes('http://103.195.238.24:443') || backend.includes('resolver.103.195.238.24.sslip.io')) {
+  if (!backend || backend.includes('84.8.220.24') || backend.includes('shortvideo-resolver.fly.dev') || backend.includes('shortvideo-resolver.onrender.com') || backend.includes('find-football-tizenbrew.onrender.com') || backend.includes('103.195.238.24') || backend.includes('resolver.103.195.238.24.sslip.io')) {
     backend = 'https://resolver.149.118.131.163.sslip.io';
   }
+  backend = backend.replace(/\/+$/, '');
   const apiKey = process.env.BACKEND_API_KEY || '299145bbcefca5e3dd0f193dc6d187b0';
 
   try {

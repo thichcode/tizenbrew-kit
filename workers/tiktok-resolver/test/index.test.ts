@@ -536,9 +536,9 @@ describe('shortvideo-feed worker', () => {
       expect(res.status).toBe(200);
       const data = await json(res) as Record<string, unknown>;
       expect(data.ok).toBe(true);
-      expect(data.webVersion).toBe('1.2.28');
-      expect(data.webBundleUrl).toContain('shortvideo-tv@1.2.28');
-      expect(data.apkVersion).toBe('1.2.28');
+      expect(data.webVersion).toBe('1.2.29');
+      expect(data.webBundleUrl).toContain('shortvideo-tv@1.2.29');
+      expect(data.apkVersion).toBe('1.2.29');
       expect(typeof data.apkVersionCode).toBe('number');
       expect(data.apkUrl).toContain('ShortVideoTV.apk');
     });

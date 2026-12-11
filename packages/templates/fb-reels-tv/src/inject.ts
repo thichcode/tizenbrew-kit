@@ -609,7 +609,7 @@ function startMediaAttempt(item, requestId, sourceUrl, shouldPlay) {
     }
   }
 
-  var APP_VERSION = '1.2.27';
+  var APP_VERSION = '1.2.29';
   var useAv = false;
   var avObjEl = null;
   var avPrepareTimer = null;

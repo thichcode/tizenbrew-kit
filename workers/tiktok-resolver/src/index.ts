@@ -627,19 +627,19 @@ async function handleDeleteSuggestions(request: Request, env: Env): Promise<Resp
 function handleAppVersion(): Response {
   return json({
     ok: true,
-    webVersion: '1.2.28',
-    webBundleUrl: 'https://cdn.jsdelivr.net/npm/shortvideo-tv@1.2.28/dist/inject.js',
+    webVersion: '1.2.29',
+    webBundleUrl: 'https://cdn.jsdelivr.net/npm/shortvideo-tv@1.2.29/dist/inject.js',
     webBundleFallbackUrl: 'https://raw.githubusercontent.com/thichcode/tizenbrew-kit/main/packages/templates/fb-reels-tv/dist/inject.js',
-    apkVersion: '1.2.28',
-    apkVersionCode: 28,
+    apkVersion: '1.2.29',
+    apkVersionCode: 29,
     apkUrl: 'https://github.com/thichcode/tizenbrew-kit/releases/latest/download/ShortVideoTV.apk',
-    changelog: 'Tự động cập nhật ngầm, tối ưu luồng phát và sửa link Reels Facebook',
+    changelog: 'Chuyển sang resolver mới, tối ưu luồng phát và sửa link Reels Facebook',
   });
 }
 
 async function handleWebInject(env: Env): Promise<Response> {
   try {
-    const res = await fetch('https://cdn.jsdelivr.net/npm/shortvideo-tv@1.2.28/dist/inject.js');
+    const res = await fetch('https://cdn.jsdelivr.net/npm/shortvideo-tv@1.2.29/dist/inject.js');
     if (res.ok) {
       const text = await res.text();
       return new Response(text, {
